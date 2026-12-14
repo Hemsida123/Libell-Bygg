@@ -1,0 +1,16 @@
+{
+  "pages": 11,
+  "browser_checks": 33,
+  "widths": [
+    1440,
+    390,
+    320,
+    600,
+    768,
+    1024,
+    1920
+  ],
+  "missing_local_links": [],
+  "form": "mail draft only; no message sent",
+  "date": "2026-12-14"
+}

@@ -1,0 +1,1 @@
+Libell Bygg – statisk webbplats. Publicera innehållet i dist/ på GitHub Pages. Ingen installation krävs. Kontaktformuläret förbereder mejl, skickar inte via server. Bild och logotyp från libellbygg.se; rättigheter ska bekräftas före kundpublicering. Inga verifierade kundomdömen eller projektbilder fanns tillgängliga. Faktaunderlag kontrollerat 2026-12-14.
